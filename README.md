@@ -124,6 +124,7 @@ src/gridrag/tables.py      table values read by code, without the LLM
 src/gridrag/rfg_types.py   module classification (Article 5), project facts
 src/gridrag/workflow.py    project requirements report
 eval/                      test questions, retrieval and answer evaluation, review of the answers
+informe.json               example project report (300 MW at 220 kV); the rows written by the LLM still need checking
 ```
 
 ## Limitations and next steps
@@ -137,6 +138,8 @@ eval/                      test questions, retrieval and answer evaluation, revi
 ## Author
 
 Amaya de Miguel Mediavilla, MSc student in the Erasmus Mundus master DREAM (Dynamics of Renewables-based Power Systems), École Centrale de Nantes and HTW Berlin.
+
+The idea for this demo comes from Moataz El Sied, Grid Integration Research Capability & Development Manager at TotalEnergies, who described the need for a tool that, given a project, gathers the grid code requirements that apply to it and shows where each one comes from.
 
 Developed with the help of [Claude Code](https://claude.com/claude-code), Anthropic's AI coding assistant.
 
